@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zyros-CSINT – Cyber Source Intelligence Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Zyros-CSINT</h1>
+            <p class="tagline">Advanced Cyber Source Intelligence & Threat Analysis</p>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Cyber Source Intelligence Platform</h2>
+            <p>Zyros-CSINT is a comprehensive platform for cybersecurity professionals to analyze threats, investigate malicious activities, and monitor cyber intelligence from publicly available sources. Leverage cutting-edge tools for threat hunting, malware analysis, and digital forensics investigations.</p>
+        </div>
+    </section>
+
+    <section class="tools-section">
+        <div class="container">
+            <h2>CSINT Analysis Tools</h2>
+            
+            <div class="tool-card">
+                <h3>🔒 Hash Analysis</h3>
+                <p>Analyze file hashes (MD5, SHA1, SHA256) for malware detection</p>
+                <input type="text" id="hashInput" placeholder="Enter file hash (MD5/SHA1/SHA256)">
+                <button onclick="analyzeHash()">Analyze Hash</button>
+                <div id="hashResults" class="results"></div>
+            </div>
+
+            <div class="tool-card">
+                <h3>🌐 URL Threat Scanner</h3>
+                <p>Check URLs for malicious content and phishing indicators</p>
+                <input type="text" id="urlInput" placeholder="Enter URL to scan">
+                <button onclick="scanURL()">Scan URL</button>
+                <div id="urlResults" class="results"></div>
+            </div>
+
+            <div class="tool-card">
+                <h3>📧 Email Header Analyzer</h3>
+                <p>Parse and analyze email headers for security investigation</p>
+                <textarea id="emailHeaderInput" placeholder="Paste email headers here..." rows="4"></textarea>
+                <button onclick="analyzeEmailHeader()">Analyze Headers</button>
+                <div id="emailResults" class="results"></div>
+            </div>
+
+            <div class="tool-card">
+                <h3>🔍 CVE Vulnerability Lookup</h3>
+                <p>Search for Common Vulnerabilities and Exposures</p>
+                <input type="text" id="cveInput" placeholder="Enter CVE ID (e.g., CVE-2024-1234)">
+                <button onclick="lookupCVE()">Search CVE</button>
+                <div id="cveResults" class="results"></div>
+            </div>
+
+            <div class="tool-card">
+                <h3>🛡️ Threat Intelligence Feeds</h3>
+                <p>Access curated threat intelligence sources</p>
+                <button onclick="showThreatFeeds()">View Threat Feeds</button>
+                <div id="threatFeedResults" class="results"></div>
+            </div>
+
+            <div class="tool-card">
+                <h3>🔐 SSL/TLS Certificate Checker</h3>
+                <p>Analyze SSL certificates and security configuration</p>
+                <input type="text" id="sslInput" placeholder="Enter domain name">
+                <button onclick="checkSSL()">Check Certificate</button>
+                <div id="sslResults" class="results"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <h2>About Zyros-CSINT</h2>
+            <p>Zyros-CSINT (Cyber Source Intelligence) is a specialized platform designed for cybersecurity professionals, threat analysts, and incident responders. We aggregate and analyze cyber threat intelligence from publicly available sources including malware databases, vulnerability repositories, threat feeds, and security research. Our tools help security teams identify, analyze, and respond to cyber threats effectively while maintaining ethical standards and legal compliance in digital investigations.</p>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>Platform Capabilities</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon">🎯</div>
+                    <h3>Threat Hunting</h3>
+                    <p>Proactively search for indicators of compromise and malicious activities.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🦠</div>
+                    <h3>Malware Analysis</h3>
+                    <p>Analyze file hashes, URLs, and malicious samples through integrated databases.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📊</div>
+                    <h3>Threat Intelligence</h3>
+                    <p>Access curated threat feeds and security advisories from trusted sources.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🔬</div>
+                    <h3>Digital Forensics</h3>
+                    <p>Investigate security incidents with comprehensive analysis tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">⚡</div>
+                    <h3>Real-time Alerts</h3>
+                    <p>Monitor emerging threats and vulnerability disclosures.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">📚</div>
+                    <h3>Knowledge Base</h3>
+                    <p>Access extensive documentation on cyber threats and mitigation strategies.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="use-cases">
+        <div class="container">
+            <h2>Who Uses Zyros-CSINT</h2>
+            <div class="use-case-grid">
+                <div class="use-case-card">
+                    <h3>🛡️ SOC Analysts</h3>
+                    <p>Monitor and respond to security incidents with comprehensive threat intelligence.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>🔍 Incident Responders</h3>
+                    <p>Investigate breaches and analyze attack vectors with forensic tools.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>🎓 Security Researchers</h3>
+                    <p>Study malware, vulnerabilities, and emerging cyber threats.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>💼 Threat Intelligence Teams</h3>
+                    <p>Aggregate and correlate threat data from multiple sources.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>🔐 Penetration Testers</h3>
+                    <p>Research vulnerabilities and validate security controls.</p>
+                </div>
+                <div class="use-case-card">
+                    <h3>🎯 Threat Hunters</h3>
+                    <p>Proactively search for hidden threats in your environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Start Your Cyber Intelligence Journey</h2>
+            <p>Join cybersecurity professionals worldwide using Zyros-CSINT to detect, analyze, and mitigate cyber threats. Access powerful tools, threat intelligence feeds, and forensic capabilities in one unified platform.</p>
+            <button class="cta-button">Access CSINT Tools</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Zyros-CSINT. All rights reserved. | Professional Cyber Threat Intelligence Platform</p>
+            <p class="disclaimer">All tools are designed for legitimate cybersecurity research, incident response, and threat analysis. Users must comply with applicable laws and organizational policies.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="visitor-logger.js"></script>
+</body>
+</html>
